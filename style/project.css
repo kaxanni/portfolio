@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css?family=Audiowide');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Audiowide", sans-serif;
+}
+
+:root {
+    --bg-color: #323031;
+    --second-bg-color: #177e89;
+    --text2-color: #d90426;
+    --text-color: #00b4d8;
+    --main-color: #a69cac;
+    --main2-color: #023047;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header_top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    background: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    font-weight: 550;
+}
+
+.nav_bar {
+    display: flex;
+    align-items: center;
+}
+
+.nav_bar a {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    font-weight: 420;
+    margin-left: 3.5rem;
+    transition: .3s;
+}
+
+.nav_bar a:hover,
+.nav_bar a.active {
+    color: var(--main-color);
+}
+
+#menu-icon {
+    font-size: 3.6rem;
+    color: var(--text-color);
+    display: none;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    width: 75%; 
+    gap: 20px;
+    margin: 40px auto;
+    padding-top: 12rem; 
+}
+
+.image-item {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.image-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+    border-color: #00ff99;
+}
+
+.image-title {
+    background: linear-gradient(90deg, #00ff99, #0033ff);
+    padding: 15px;
+    text-align: center;
+    font-size: 1.5em;
+    text-transform: uppercase;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.details {
+    display: none;
+    flex-direction: row;
+    width: 100%;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #252525;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.image-item.expanded .details {
+    display: flex;
+}
+
+.details img {
+    width: 40%;
+    height: auto;
+    border-radius: 5px;
+    margin-right: 15px;
+    border: 1px solid #00ff99;
+    transition: transform 0.3s ease;
+}
+
+.image-item:hover .details img {
+    transform: scale(1.02);
+}
+
+.description {
+    width: 55%;
+    color: #ddd;
+}
+
+.description p {
+    margin: 10px 0;
+    font-size: 1.1em;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+.description p strong {
+    color: #00ff99;
+    text-transform: uppercase;
+}
+
+.view-code-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 25px;
+    background: #00ff99;
+    color: #000;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    box-shadow: 0px 4px 10px rgba(0, 255, 153, 0.2);
+}
+
+.view-code-btn:hover {
+    background: #0033ff;
+    color: #fff;
+    box-shadow: 0px 4px 15px rgba(0, 51, 255, 0.5);
+}
+
+.footer {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 1.4rem;
+    position: relative;
+    bottom: 0;
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+.footer a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1.4rem;
+}
+
+.footer a:hover {
+    color: var(--text2-color);
+}
+
+.footer .social_links {
+    margin-top: 1rem;
+}
+
+.footer .social_links a {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 1.5rem;
+    font-size: 1.6rem;
+    transition: color 0.3s;
+}
+
+.footer .social_links i {
+    margin-right: 0.5rem;
+    font-size: 2rem;
+}
+
+.footer .social_links a:hover {
+    color: var(--text2-color);
+}
+
+/* Mobile Menu Styles */
+@media (max-width: 768px) {
+    /* Keep the header and logo visible on mobile */
+    .header_top {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem 2rem;
+        background-color: var(--bg-color); /* Background color for clarity */
+        z-index: 1000; /* Ensure it's on top */
+    }
+
+    /* Hide navigation links initially on mobile */
+    .nav_bar {
+        display: none; /* Hidden by default on mobile */
+    }
+
+    /* Show the menu icon on mobile */
+    #menu-icon {
+        display: block; /* Show the menu icon on mobile view */
+    }
+
+    /* When the menu is active (clicked), display the navigation links */
+    .nav_bar.active {
+        display: flex; /* Show the nav bar when active */
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 70%;
+        height: 100vh;
+        background: var(--bg-color);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 999;
+    }
+
+    /* Style the navigation links for mobile */
+    .nav_bar a {
+        font-size: 2.5rem;
+        margin: 2rem 0;
+        color: var(--text-color);
+    }
+
+    .nav_bar a:hover {
+        color: var(--main-color);
+    }
+}
+
+/* Footer */
+.footer {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 1.4rem;
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+.footer a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1.4rem;
+}
+
+.footer a:hover {
+    color: var(--text2-color);
+}
+
+.footer .social_links {
+    margin-top: 1rem;
+}
+
+.footer .social_links a {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 1.5rem;
+    font-size: 1.6rem;
+}
+
+.footer .social_links i {
+    margin-right: 0.5rem;
+    font-size: 2rem;
+}
+
+

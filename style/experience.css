@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css?family=Audiowide');
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Audiowide", sans-serif;
+}
+
+:root {
+    --bg-color: #323031;
+    --second-bg-color: #177e89;
+    --text2-color: #d90426;
+    --text-color: #00b4d8;
+    --main-color: #a69cac;
+    --main2-color: #023047;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Navbar Styling */
+.header_top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ensure items are spaced between left and right */
+    z-index: 100;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    font-weight: 550;
+}
+
+.nav_bar {
+    display: flex;
+    align-items: center;
+}
+
+.nav_bar a {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    font-weight: 420;
+    margin-left: 3.5rem;
+    transition: .3s;
+}
+
+.nav_bar a:hover,
+.nav_bar a.active {
+    color: var(--main-color);
+}
+
+#menu-icon {
+    font-size: 3.6rem;
+    color: var(--text-color);
+    font-weight: 550;
+    display: none;
+}
+
+.experience {
+    padding-top: 12rem; /* To prevent content from hiding behind the fixed navbar */
+}
+
+.experience h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.experience_content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.experience_entry {
+    background: #2b2d42;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.experience_entry h2 {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.experience_entry h3 {
+    font-size: 1.8rem;
+    color: #8d99ae;
+    margin-bottom: 1rem;
+}
+
+.experience_entry p {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.experience_container {
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background: #2b2d42; /* Background color of the container */
+    box-shadow: 0 0 15px rgba(0, 180, 216, 0.6); /* Glow effect */
+    margin: 0 auto; /* Center the container */
+    max-width: 800px; /* Optional: limit the width of the container */
+}
+
+/* Adjust the experience_content within the container */
+.experience_content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Adjust experience_entry to remove its background */
+.experience_entry {
+    background: transparent; /* Remove background to show container's background */
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.footer {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 1.4rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid var(--accent-color);
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+.footer a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1.4rem;
+}
+
+.footer a:hover {
+    color: var(--accent-color);
+}
+
+.footer .social_links {
+    margin-top: 1rem;
+}
+
+.footer .social_links a {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 1.5rem;
+    font-size: 1.6rem;
+    transition: color 0.3s;
+}
+
+.footer .social_links i {
+    margin-right: 0.5rem;
+    font-size: 2rem;
+}
+
+.footer .social_links a:hover {
+    color: var(--accent-color);
+}
+
+@media (max-width: 1024px) {
+    .experience h1 {
+        font-size: 3rem;
+    }
+
+    .experience_entry h2 {
+        font-size: 2rem;
+    }
+
+    .experience_entry h3 {
+        font-size: 1.4rem;
+    }
+
+    .experience_entry p {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header_top {
+        padding: 1rem 2rem;
+    }
+
+    .logo {
+        font-size: 2rem;
+    }
+
+    .nav_bar {
+        display: none; /* Hide nav bar on mobile */
+    }
+
+    #menu-icon {
+        display: block;
+    }
+
+    /* Mobile Menu */
+    .nav_bar.active {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: 0;
+        background: var(--primary-color);
+        width: 70%;
+        height: 100vh;
+        padding-top: 5rem;
+        z-index: 1000;
+    }
+
+    .nav_bar.active a {
+        margin: 1.5rem 0;
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .experience {
+        padding-top: 6rem;
+    }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style/mainStyle.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="content">
+        <header class="header_top">
+            <a href="#" class="logo">JLG.</a>
+            <div class="bx bx-menu" id="menu-icon" onclick="toggleMenu()"></div>
+
+            <nav class="nav_bar">
+                <a href="main_page.html" class="active">Home</a>
+                <a href="experience.html">Experience</a>
+                <a href="project.html">Projects</a>
+            </nav>
+        </header>
+        <main>
+            <section class="home" id="home">
+                <div class="border-wrapper">
+                    <div class="home_content">
+                        <h1>Hi, I'm <span>Jake Lloyd Ganoy</span></h1>
+                        <div class="text_animate">
+                            <h3>Computer Engineering </h3>
+                        </div>
+                        <p>A dedicated Computer Engineering student with experience in software development, 
+                            web development, and embedded systems. Seeking opportunities to apply technical skills and problem-solving abilities in real-world projects 
+                            while growing as a professional in the tech industry.
+                        </p>
+                        <div class="btn_box">
+                            <a href="#" class="btn" onclick="showEducation()">Education</a>
+                            <a href="#" class="btn" onclick="showSkills()">Skills</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="home_imgLogo">
+                    <img src="images/jlgLogo.png" alt="img_logo" class="updown_anim">
+                </div>
+            </section>
+        </main>
+    </div>
+        <div class="education" id="education">
+            <span class="close" onclick="closeEducation()">&times;</span>
+            <h2 class="heading">My <span class="highlight">Educational</span> Background</h2>
+            <div class="education_row">
+                <div class="education_column">
+                    <h3 class="title">Education</h3>
+                    <div class="education_box"></div>
+                        <div class="education_content">
+                            <div class="content">
+                                <div class="year"> <i class='bx bxs-calendar'></i> 2012-2016</div>
+                                <h2>Junior High-School Completion</h3>
+                                <h3>Immaculate Heart of Mary Academy</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="education_box"></div>
+                        <div class="education_content">
+                            <div class="content">
+                                <div class="year"> <i class='bx bxs-calendar'></i> 2016-2018</div>
+                                <h2>Senior High-School Completion</h3>
+                                <h3>Immaculate Heart of Mary Academy</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="education_box"></div>
+                        <div class="education_content">
+                            <div class="content">
+                                <div class="year"> <i class='bx bxs-calendar'></i> 2018-Present</div>
+                                <h2>College Level</h3>
+                                <h3>Ateneo de Davao University (2018-2022)</h3>
+                                <h3>Malayan Colleges Mindanao (2024-Present)</h3>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                </div>
+            </div>
+
+        </div>
+        <div class="skills" id="skills">
+            <span class="close" onclick="closeSkills()">&times;</span>
+            <h2 class="heading">My <span>Skills</span></h2>
+            <div class="skill_content">
+                <div class="progress">
+                    <h3>HTML <span>20%</span></h3>
+                    <div class="bar"><span data-percent="20"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>CSS <span>15%</span></h3>
+                    <div class="bar"><span data-percent="15"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>JavaScript <span>10%</span></h3>
+                    <div class="bar"><span data-percent="10"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>Python <span>28%</span></h3>
+                    <div class="bar"><span data-percent="28"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>C# <span>31%</span></h3>
+                    <div class="bar"><span data-percent="31"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>Raspberry Pi <span>13%</span></h3>
+                    <div class="bar"><span data-percent="13"></span></div>
+                </div>
+    
+                <div class="progress">
+                    <h3>Microprocessors <span>15%</span></h3>
+                    <div class="bar"><span data-percent="15"></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 Jake Lloyd Ganoy</p>
+        <p>Contact: <a href="mailto:ganoyjake@gmail.com">ganoyjake@gmail.com</a> | <a href="tel:+639556680399">+639556680399</a></p>
+        <div class="social_links">
+            <a href="https://www.linkedin.com/in/jake-lloyd-ganoy" target="_blank">
+                <i class='bx bxl-linkedin'></i> LinkedIn
+            </a>
+            <a href="https://github.com/kaxanni" target="_blank">
+                <i class='bx bxl-github'></i> GitHub
+            </a>
+        </div>
+    </footer>
+        
+</body>
+<script src="javaFolder/jsMain.js"></script>
+</html>
